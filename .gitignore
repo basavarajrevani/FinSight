@@ -1,0 +1,56 @@
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# Node.js
+node_modules/
+npm-startup.log
+frontend/node_modules/
+dist/
+build/
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+YahooLivePrice/venv/
+YahooLivePrice/__pycache__/
+.ipynb_checkpoints/
+
+# Java (Maven)
+target/
+PortfolioManager/PortfolioManager/target/
+.mvn/
+PortfolioManager/PortfolioManager/.mvn/
+HELP.md
+
+# Environment / Sensitive
+.env
+.env.local
+.env.*.local
+*.jks
+*.p12
+*.pem
+
+# Logs and OS
+*.log
+Thumbs.db
+.DS_Store
+ASSET_UPDATE_COMPLETE.txt
+FIX_INSTRUCTIONS.txt
+commands.txt
+concepts.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
